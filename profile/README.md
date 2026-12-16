@@ -35,7 +35,9 @@
 
 ## 开源
 
-客户端将以 AGPL-3.0 开源，基于开源项目 [Kettu](https://github.com/KettuAI/Kettu) 二次开发。第一版发布时公开源码，到时候这里会列出各个仓库。
+客户端将以 AGPL-3.0 开源，基于开源项目 [Kettu](https://github.com/KettuAI/Kettu) 二次开发，第一版发布时公开源码。已经公开的仓库：
+
+- [native-plugins](https://github.com/yuyu-works/native-plugins)：灵动岛（macOS）和远程桌面（macOS、Windows）两个原生插件的源码，AGPL-3.0。
 
 鱼鱼的 logo 和吉祥物是我们的品牌素材，不在开源许可的范围内。
 
@@ -70,7 +72,9 @@ The first release is on its way. See the [roadmap](https://code.anzhiyu.com/en/r
 
 ### Open source
 
-The client will be released under AGPL-3.0, built on the open-source project [Kettu](https://github.com/KettuAI/Kettu). The source goes public with the first release, and the repositories will be listed here.
+The client will be released under AGPL-3.0, built on the open-source project [Kettu](https://github.com/KettuAI/Kettu). The source goes public with the first release. Already public:
+
+- [native-plugins](https://github.com/yuyu-works/native-plugins): source of the Dynamic Island (macOS) and Remote Desktop (macOS, Windows) native plugins. AGPL-3.0.
 
 The Yuyu logo and mascot are our brand assets and aren’t covered by the open-source license.
 
