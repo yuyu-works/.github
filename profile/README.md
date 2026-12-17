@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://code.anzhiyu.com">官网</a> ·
+  <a href="https://code.anzhiyu.com/download/">下载</a> ·
   <a href="https://code.anzhiyu.com/docs/">文档</a> ·
   <a href="https://code.anzhiyu.com/roadmap/">路线图</a> ·
   <a href="https://qm.qq.com/q/KaZDD1BCaQ">QQ 交流群</a> ·
@@ -16,12 +17,12 @@
 
 鱼鱼 Code 是编码 Agent 工作台：Mac、Windows、Linux 几台电脑一起干活，人不在电脑前也能用手机接着管。Claude Code、Codex、OpenCode 等 40 多个 Agent 随便搭，订阅、中转站、自己的 Key 都能接上各家模型。
 
-第一版正在开发，进度看[路线图](https://code.anzhiyu.com/roadmap/)。关注这个组织，发布时第一时间知道。
+0.1.0 已经发布。到[下载页](https://code.anzhiyu.com/download/)选你的系统：macOS、Windows、Linux 和 Android，没有界面的服务器可以只装守护进程。iPhone 版还没开放。每次更新看[更新日志](https://code.anzhiyu.com/changelog/)，后面的计划看[路线图](https://code.anzhiyu.com/roadmap/)。
 
 ## 五件事，一个工作台
 
 - **多机器协同**：家里、公司的电脑和服务器配对进来，一件事交给几台接力做。
-- **多平台协同**：Mac、Windows、Linux 和手机一套用法，网页、iOS、安卓一起开发。
+- **多平台协同**：Mac、Windows、Linux 和手机一套用法，网页、iOS、安卓一起开发。手机端现在能装安卓版，iPhone 版还没开放。
 - **远程协同**：人不在电脑前，手机上批准改动、看进度、接着聊。
 - **多 Agent**：Claude Code、Codex、OpenCode 等 40 多个 Agent 并排跑，还能交接。
 - **多模型适配**：Claude、GPT、Gemini、DeepSeek，订阅、中转站、自己的 Key 都能用。
@@ -35,8 +36,9 @@
 
 ## 开源
 
-客户端将以 AGPL-3.0 开源，基于开源项目 [Kettu](https://github.com/KettuAI/Kettu) 二次开发，第一版发布时公开源码。已经公开的仓库：
+客户端源码已经公开，AGPL-3.0，基于开源项目 [Kettu](https://github.com/KettuAI/Kettu) 二次开发。反馈问题请到 yuyu-code 仓库的 Issues。公开的仓库：
 
+- [yuyu-code](https://github.com/yuyu-works/yuyu-code)：客户端源码，AGPL-3.0。
 - [native-plugins](https://github.com/yuyu-works/native-plugins)：灵动岛（macOS）和远程桌面（macOS、Windows）两个原生插件的源码，AGPL-3.0。
 
 鱼鱼的 logo 和吉祥物是我们的品牌素材，不在开源许可的范围内。
@@ -53,12 +55,12 @@
 
 **Yuyu Code** is a workbench for coding agents. Put your Macs, Windows PCs and Linux boxes to work together, and keep going from your phone when you step away. Mix 40+ agents and bring any model through subscriptions, API proxies or your own keys.
 
-The first release is on its way. See the [roadmap](https://code.anzhiyu.com/en/roadmap/), and follow this organization to hear the moment it ships.
+Version 0.1.0 is out. Pick your system on the [download page](https://code.anzhiyu.com/en/download/): macOS, Windows, Linux and Android, plus a daemon-only install for servers without a screen. The iPhone app isn’t available yet. See the [changelog](https://code.anzhiyu.com/changelog/) for each update and the [roadmap](https://code.anzhiyu.com/en/roadmap/) for what’s next.
 
 ### Five things, one workbench
 
 - **Multi-machine**: Pair your computers and servers, and let them pass one job along.
-- **Multi-platform**: One way of working on Mac, Windows, Linux and mobile. Build web, iOS and Android side by side.
+- **Multi-platform**: One way of working on Mac, Windows, Linux and mobile. Build web, iOS and Android side by side. The phone app is on Android for now; the iPhone app isn’t available yet.
 - **Remote control**: Away from your desk? Approve changes, follow progress and keep chatting from your phone.
 - **Multiple agents**: Claude Code, Codex, OpenCode and 40+ more, side by side, handing work off.
 - **Any model**: Claude, GPT, Gemini, DeepSeek — through subscriptions, API proxies or your own keys.
@@ -72,8 +74,9 @@ The first release is on its way. See the [roadmap](https://code.anzhiyu.com/en/r
 
 ### Open source
 
-The client will be released under AGPL-3.0, built on the open-source project [Kettu](https://github.com/KettuAI/Kettu). The source goes public with the first release. Already public:
+The client source is public under AGPL-3.0, built on the open-source project [Kettu](https://github.com/KettuAI/Kettu). Report problems in the Issues of the yuyu-code repository. Public repositories:
 
+- [yuyu-code](https://github.com/yuyu-works/yuyu-code): the client source. AGPL-3.0.
 - [native-plugins](https://github.com/yuyu-works/native-plugins): source of the Dynamic Island (macOS) and Remote Desktop (macOS, Windows) native plugins. AGPL-3.0.
 
 The Yuyu logo and mascot are our brand assets and aren’t covered by the open-source license.
