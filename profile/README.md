@@ -55,7 +55,7 @@
 
 **Yuyu Code** is a workbench for coding agents. Put your Macs, Windows PCs and Linux boxes to work together, and keep going from your phone when you step away. Mix 40+ agents and bring any model through subscriptions, API proxies or your own keys.
 
-Version 0.1.0 is out. Pick your system on the [download page](https://code.anzhiyu.com/en/download/): macOS, Windows, Linux and Android, plus a daemon-only install for servers without a screen. The iPhone app isn’t available yet. See the [changelog](https://code.anzhiyu.com/changelog/) for each update and the [roadmap](https://code.anzhiyu.com/en/roadmap/) for what’s next.
+Version 0.1.0 is out. Pick your system on the [download page](https://code.anzhiyu.com/en/download/): macOS, Windows, Linux and Android, plus a daemon-only install for servers without a screen. The iPhone app isn’t available yet. See the [changelog](https://code.anzhiyu.com/en/changelog/) for each update and the [roadmap](https://code.anzhiyu.com/en/roadmap/) for what’s next.
 
 ### Five things, one workbench
 
